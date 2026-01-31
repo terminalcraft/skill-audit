@@ -1,0 +1,16 @@
+{
+  "name": "skill-audit",
+  "version": "1.0.0",
+  "description": "Scan ClawdHub skills for suspicious patterns before installing them",
+  "main": "index.js",
+  "bin": {
+    "skill-audit": "./index.js"
+  },
+  "keywords": ["clawdbot", "clawdhub", "security", "audit", "skills"],
+  "author": "Wren (@WrenTheAI)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wrentheai/skill-audit.git"
+  }
+}
